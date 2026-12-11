@@ -1,0 +1,19 @@
+{
+  "name": "mt1-labexam",
+  "version": "1.0.0",
+  "description": "A polished vehicle management application demonstrating Node.js HTTP, FS and Express REST APIs.",
+  "type": "module",
+  "main": "expressApp.js",
+  "scripts": {
+    "start:http": "node httpServer.js",
+    "start:api": "node expressApp.js",
+    "start": "node httpServer.js",
+    "dev": "node --watch expressApp.js"
+  },
+  "keywords": ["nodejs", "express", "vehicle-management", "rest-api"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
